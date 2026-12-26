@@ -10,7 +10,7 @@ const BASE = (() => {
       c('Риф', B, 3, 2, 4, any, [aft, yes, 'draw']), c('Рожеве хутро', D, 4, 2, 4, any), c('Фідбек', D, 3, 2, 3, any, [now, yes, 'cancel']),
       c('Соло на краю даху', S, 0, 2, 3, hero, [aft, yes, 'storm', 1], [aft, yes, 'draw']), c('Вихід на біс', S, 0, 1, 2, hero, [aft, yes, 'heal', 2], [aft, yes, 'action']), c('Нова колонка', S, 0, 3, 3, any, [aft, yes, 'revive'], [aft, yes, 'move', 1]),
     ]),
-    h('kai', 'Кайсяку', 'Забирає зброю, щоб сховати її глибше, ніж ховають мертвих', '#ff3b3b', 13, 3, false, 'regen', solo, [
+    h('kai', 'Токуґава', 'Терпляче перечікує ворогів, а тоді б’є один раз', '#ff3b3b', 13, 3, false, 'regen', solo, [
       c('Ривок катаною', A, 4, 3, 4, any, [aft, 'win', 'move', 2]), c('Тиша', A, 6, 1, 2, any, [aft, yes, 'heal', 1]), c('П’ять розрізів', A, 3, 2, 3, any, [aft, 'win', 'damage', 1]),
       c('Сюрікен', S, 0, 2, 3, any, [aft, yes, 'damage', 1], [aft, yes, 'draw']), c('Чесний клинок', B, 4, 2, 5, any), c('Рукав кімоно', D, 3, 2, 4, any, [aft, yes, 'move', 1]),
       c('Зустрічний розріз', D, 4, 1, 4, any, [aft, 'win', 'damage', 1]), c('Ковток чаю', S, 0, 1, 2, any, [aft, yes, 'heal', 3]), c('Полум’я в окулярах', B, 3, 2, 3, any, [dur, 'low', 'power', 2]),
